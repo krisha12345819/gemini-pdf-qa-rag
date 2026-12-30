@@ -1,5 +1,9 @@
 # ✦ Folio · PDF passage search
 
+[![Open Folio on Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gemini-pdf-app-rag.streamlit.app/)
+
+**[Try the live app](https://gemini-pdf-app-rag.streamlit.app/)** with the sample AI handbook or upload your own PDF.
+
 Find the page that explains a concept in your notes. Folio turns Krisha’s Gemini RAG practice notebook into an interactive Streamlit app. It covers the retrieval stage of RAG and returns original passages with page numbers and cosine scores.
 
 ![Folio home screen with the sample AI handbook](images/home.png)
